@@ -22,6 +22,11 @@ Also exploring offensive security and OSINT through hands-on study and controlle
 <p><img src="https://skillicons.dev/icons?i=python,bash,powershell,cs,vscode,visualstudio,git&theme=dark" alt="Python, Bash, PowerShell, C sharp, Visual Studio Code, Visual Studio, Git" /></p>
 
 <p><img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,kali&theme=dark" alt="Windows, Linux, Ubuntu, Kali Linux" /></p>
+<h2>Most Used Languages</h2>
+
+<div align="center">
+  <img src="./assets/languages.svg" alt="Most Used Languages" />
+</div>
 
 <h2>Security interests</h2>
 

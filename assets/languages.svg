@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="404" viewBox="0 0 500 404">
+<rect width="100%" height="100%" rx="12" fill="#0d1117"/>
+<text x="20" y="30" fill="#ffffff" font-size="18" font-weight="bold">Most Used Languages</text>
+<text x="20" y="67" fill="#c9d1d9" font-size="12">Python</text>
+<rect x="20" y="73" width="420" height="8" rx="4" fill="#30363d"/>
+<rect x="20" y="73" width="230.42" height="8" rx="4" fill="#3572A5"/>
+<text x="450" y="67" fill="#c9d1d9" font-size="12" text-anchor="end">54.9%</text>
+<text x="20" y="105" fill="#c9d1d9" font-size="12">C#</text>
+<rect x="20" y="111" width="420" height="8" rx="4" fill="#30363d"/>
+<rect x="20" y="111" width="110.64" height="8" rx="4" fill="#178600"/>
+<text x="450" y="105" fill="#c9d1d9" font-size="12" text-anchor="end">26.3%</text>
+<text x="20" y="143" fill="#c9d1d9" font-size="12">JavaScript</text>
+<rect x="20" y="149" width="420" height="8" rx="4" fill="#30363d"/>
+<rect x="20" y="149" width="37.60" height="8" rx="4" fill="#f1e05a"/>
+<text x="450" y="143" fill="#c9d1d9" font-size="12" text-anchor="end">9.0%</text>
+<text x="20" y="181" fill="#c9d1d9" font-size="12">PowerShell</text>
+<rect x="20" y="187" width="420" height="8" rx="4" fill="#30363d"/>
+<rect x="20" y="187" width="13.95" height="8" rx="4" fill="#8b949e"/>
+<text x="450" y="181" fill="#c9d1d9" font-size="12" text-anchor="end">3.3%</text>
+<text x="20" y="219" fill="#c9d1d9" font-size="12">HTML</text>
+<rect x="20" y="225" width="420" height="8" rx="4" fill="#30363d"/>
+<rect x="20" y="225" width="9.40" height="8" rx="4" fill="#e34c26"/>
+<text x="450" y="219" fill="#c9d1d9" font-size="12" text-anchor="end">2.2%</text>
+<text x="20" y="257" fill="#c9d1d9" font-size="12">CSS</text>
+<rect x="20" y="263" width="420" height="8" rx="4" fill="#30363d"/>
+<rect x="20" y="263" width="8.60" height="8" rx="4" fill="#563d7c"/>
+<text x="450" y="257" fill="#c9d1d9" font-size="12" text-anchor="end">2.0%</text>
+<text x="20" y="295" fill="#c9d1d9" font-size="12">C++</text>
+<rect x="20" y="301" width="420" height="8" rx="4" fill="#30363d"/>
+<rect x="20" y="301" width="3.30" height="8" rx="4" fill="#f34b7d"/>
+<text x="450" y="295" fill="#c9d1d9" font-size="12" text-anchor="end">0.8%</text>
+<text x="20" y="333" fill="#c9d1d9" font-size="12">C</text>
+<rect x="20" y="339" width="420" height="8" rx="4" fill="#30363d"/>
+<rect x="20" y="339" width="1.69" height="8" rx="4" fill="#555555"/>
+<text x="450" y="333" fill="#c9d1d9" font-size="12" text-anchor="end">0.4%</text>
+</svg>
