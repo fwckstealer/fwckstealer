@@ -1,36 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="404" viewBox="0 0 500 404">
-<rect width="100%" height="100%" rx="12" fill="#0d1117"/>
-<text x="20" y="30" fill="#ffffff" font-size="18" font-weight="bold">Most Used Languages</text>
-<text x="20" y="67" fill="#c9d1d9" font-size="12">Python</text>
-<rect x="20" y="73" width="420" height="8" rx="4" fill="#30363d"/>
-<rect x="20" y="73" width="230.42" height="8" rx="4" fill="#3572A5"/>
-<text x="450" y="67" fill="#c9d1d9" font-size="12" text-anchor="end">54.9%</text>
-<text x="20" y="105" fill="#c9d1d9" font-size="12">C#</text>
-<rect x="20" y="111" width="420" height="8" rx="4" fill="#30363d"/>
-<rect x="20" y="111" width="110.64" height="8" rx="4" fill="#178600"/>
-<text x="450" y="105" fill="#c9d1d9" font-size="12" text-anchor="end">26.3%</text>
-<text x="20" y="143" fill="#c9d1d9" font-size="12">JavaScript</text>
-<rect x="20" y="149" width="420" height="8" rx="4" fill="#30363d"/>
-<rect x="20" y="149" width="37.60" height="8" rx="4" fill="#f1e05a"/>
-<text x="450" y="143" fill="#c9d1d9" font-size="12" text-anchor="end">9.0%</text>
-<text x="20" y="181" fill="#c9d1d9" font-size="12">PowerShell</text>
-<rect x="20" y="187" width="420" height="8" rx="4" fill="#30363d"/>
-<rect x="20" y="187" width="13.95" height="8" rx="4" fill="#8b949e"/>
-<text x="450" y="181" fill="#c9d1d9" font-size="12" text-anchor="end">3.3%</text>
-<text x="20" y="219" fill="#c9d1d9" font-size="12">HTML</text>
-<rect x="20" y="225" width="420" height="8" rx="4" fill="#30363d"/>
-<rect x="20" y="225" width="9.40" height="8" rx="4" fill="#e34c26"/>
-<text x="450" y="219" fill="#c9d1d9" font-size="12" text-anchor="end">2.2%</text>
-<text x="20" y="257" fill="#c9d1d9" font-size="12">CSS</text>
-<rect x="20" y="263" width="420" height="8" rx="4" fill="#30363d"/>
-<rect x="20" y="263" width="8.60" height="8" rx="4" fill="#563d7c"/>
-<text x="450" y="257" fill="#c9d1d9" font-size="12" text-anchor="end">2.0%</text>
-<text x="20" y="295" fill="#c9d1d9" font-size="12">C++</text>
-<rect x="20" y="301" width="420" height="8" rx="4" fill="#30363d"/>
-<rect x="20" y="301" width="3.30" height="8" rx="4" fill="#f34b7d"/>
-<text x="450" y="295" fill="#c9d1d9" font-size="12" text-anchor="end">0.8%</text>
-<text x="20" y="333" fill="#c9d1d9" font-size="12">C</text>
-<rect x="20" y="339" width="420" height="8" rx="4" fill="#30363d"/>
-<rect x="20" y="339" width="1.69" height="8" rx="4" fill="#555555"/>
-<text x="450" y="333" fill="#c9d1d9" font-size="12" text-anchor="end">0.4%</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="109" viewBox="0 0 420 109">
+<style>.name{fill:#a0a0a0}.pct{fill:#a0a0a0}@media(prefers-color-scheme:light){.name{fill:#444444}.pct{fill:#666666}}@media(prefers-color-scheme:dark){.name{fill:#e6e6e6}.pct{fill:#a0a0a0}}</style>
+<defs><clipPath id="bar"><rect x="10" y="8" width="400" height="8" rx="4"/></clipPath></defs>
+<g clip-path="url(#bar)">
+<rect x="10.0000" y="8" width="219.4495" height="8" fill="#ededed"/>
+<rect x="229.4495" y="8" width="105.3733" height="8" fill="#b0b0b0"/>
+<rect x="334.8228" y="8" width="35.8049" height="8" fill="#898989"/>
+<rect x="370.6277" y="8" width="13.2812" height="8" fill="#737373"/>
+<rect x="383.9089" y="8" width="8.9527" height="8" fill="#636363"/>
+<rect x="392.8616" y="8" width="8.1900" height="8" fill="#535353"/>
+<rect x="401.0516" y="8" width="3.1418" height="8" fill="#454545"/>
+<rect x="404.1934" y="8" width="1.6059" height="8" fill="#393939"/>
+<rect x="405.7993" y="8" width="4.2007" height="8" fill="#303030"/>
+</g>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13">
+<circle cx="14" cy="35" r="4" fill="#ededed"/>
+<text class="name" x="24" y="39" font-weight="500">Python</text>
+<text class="pct" x="135" y="39" text-anchor="end">54.9%</text>
+<circle cx="151" cy="35" r="4" fill="#b0b0b0"/>
+<text class="name" x="161" y="39" font-weight="500">C#</text>
+<text class="pct" x="272" y="39" text-anchor="end">26.3%</text>
+<circle cx="288" cy="35" r="4" fill="#898989"/>
+<text class="name" x="298" y="39" font-weight="500">JavaScript</text>
+<text class="pct" x="409" y="39" text-anchor="end">9.0%</text>
+<circle cx="14" cy="60" r="4" fill="#737373"/>
+<text class="name" x="24" y="64" font-weight="500">PowerShell</text>
+<text class="pct" x="135" y="64" text-anchor="end">3.3%</text>
+<circle cx="151" cy="60" r="4" fill="#636363"/>
+<text class="name" x="161" y="64" font-weight="500">HTML</text>
+<text class="pct" x="272" y="64" text-anchor="end">2.2%</text>
+<circle cx="288" cy="60" r="4" fill="#535353"/>
+<text class="name" x="298" y="64" font-weight="500">CSS</text>
+<text class="pct" x="409" y="64" text-anchor="end">2.0%</text>
+<circle cx="14" cy="85" r="4" fill="#454545"/>
+<text class="name" x="24" y="89" font-weight="500">C++</text>
+<text class="pct" x="135" y="89" text-anchor="end">0.8%</text>
+<circle cx="151" cy="85" r="4" fill="#393939"/>
+<text class="name" x="161" y="89" font-weight="500">C</text>
+<text class="pct" x="272" y="89" text-anchor="end">0.4%</text>
+<circle cx="288" cy="85" r="4" fill="#303030"/>
+<text class="name" x="298" y="89" font-weight="500">Others</text>
+<text class="pct" x="409" y="89" text-anchor="end">1.1%</text>
+</g>
 </svg>

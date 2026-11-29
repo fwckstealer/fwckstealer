@@ -8,22 +8,7 @@ from collections import defaultdict
 GITHUB_USERNAME = "fwckstealer"
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
 
-COLORS = {
-    "Python": "#3572A5",
-    "JavaScript": "#f1e05a",
-    "TypeScript": "#3178c6",
-    "HTML": "#e34c26",
-    "CSS": "#563d7c",
-    "Java": "#b07219",
-    "C": "#555555",
-    "C++": "#f34b7d",
-    "C#": "#178600",
-    "PHP": "#4F5D95",
-    "Go": "#00ADD8",
-    "Rust": "#dea584",
-    "Ruby": "#701516",
-    "Shell": "#89e051",
-}
+GRAYS = ("#ededed", "#b0b0b0", "#898989", "#737373", "#636363", "#535353", "#454545", "#393939", "#303030")
 
 def github_request(url):
     headers = {
@@ -92,71 +77,49 @@ def get_languages():
 
 
 def generate_svg(languages):
-    total = sum(languages.values())
+    from html import escape
 
+    total = sum(languages.values())
     if total == 0:
         raise ValueError("Nenhuma linguagem encontrada.")
 
-    sorted_languages = sorted(
-        languages.items(),
-        key=lambda item: item[1],
-        reverse=True
-    )[:8]
+    entries = sorted(languages.items(), key=lambda item: item[1], reverse=True)[:8]
+    remaining = total - sum(amount for _, amount in entries)
+    if remaining > 0:
+        entries.append(("Others", remaining))
 
-    width = 500
-    height = 100 + len(sorted_languages) * 38
-
+    width = 420
+    bar_width = 400
+    rows = (len(entries) + 2) // 3
+    height = 34 + rows * 25
     svg = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" '
-        f'width="{width}" height="{height}" '
-        f'viewBox="0 0 {width} {height}">',
-        '<rect width="100%" height="100%" rx="12" fill="#0d1117"/>',
-        '<text x="20" y="30" fill="#ffffff" '
-        'font-size="18" font-weight="bold">'
-        'Most Used Languages</text>'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
+        '<style>.name{fill:#a0a0a0}.pct{fill:#a0a0a0}@media(prefers-color-scheme:light){.name{fill:#444444}.pct{fill:#666666}}@media(prefers-color-scheme:dark){.name{fill:#e6e6e6}.pct{fill:#a0a0a0}}</style>',
+        '<defs><clipPath id="bar"><rect x="10" y="8" width="400" height="8" rx="4"/></clipPath></defs>',
+        '<g clip-path="url(#bar)">'
     ]
 
-    y = 55
+    x = 10
+    for index, (language, amount) in enumerate(entries):
+        color = GRAYS[index]
+        segment = bar_width * amount / total
+        svg.append(f'<rect x="{x:.4f}" y="8" width="{segment:.4f}" height="8" fill="{color}"/>')
+        x += segment
 
-    for language, amount in sorted_languages:
+    svg.extend(['</g>', '<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13">'])
+    for index, (language, amount) in enumerate(entries):
+        x = 10 + (index % 3) * 137
+        y = 39 + (index // 3) * 25
+        color = GRAYS[index]
         percentage = amount / total * 100
-        color = COLORS.get(language, "#8b949e")
-        bar_width = percentage * 4.2
+        svg.append(f'<circle cx="{x + 4}" cy="{y - 4}" r="4" fill="{color}"/>')
+        svg.append(f'<text class="name" x="{x + 14}" y="{y}" font-weight="500">{escape(language)}</text>')
+        svg.append(f'<text class="pct" x="{x + 125}" y="{y}" text-anchor="end">{percentage:.1f}%</text>')
 
-        svg.append(
-            f'<text x="20" y="{y + 12}" fill="#c9d1d9" '
-            f'font-size="12">{language}</text>'
-        )
-
-        svg.append(
-            f'<rect x="20" y="{y + 18}" width="420" height="8" '
-            f'rx="4" fill="#30363d"/>'
-        )
-
-        svg.append(
-            f'<rect x="20" y="{y + 18}" width="{bar_width:.2f}" '
-            f'height="8" rx="4" fill="{color}"/>'
-        )
-
-        svg.append(
-            f'<text x="450" y="{y + 12}" fill="#c9d1d9" '
-            f'font-size="12" text-anchor="end">'
-            f'{percentage:.1f}%</text>'
-        )
-
-        y += 38
-
-    svg.append("</svg>")
-
-    output = (
-        Path(__file__).resolve().parent.parent
-        / "assets"
-        / "languages.svg"
-    )
-
+    svg.extend(['</g>', '</svg>'])
+    output = Path(__file__).resolve().parent.parent / "assets" / "languages.svg"
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text("\n".join(svg), encoding="utf-8")
-
     print(f"SVG gerado com sucesso: {output}")
 
 if __name__ == "__main__":
