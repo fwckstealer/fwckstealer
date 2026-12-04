@@ -2,38 +2,38 @@
 <style>.name{fill:#a0a0a0}.pct{fill:#a0a0a0}@media(prefers-color-scheme:light){.name{fill:#444444}.pct{fill:#666666}}@media(prefers-color-scheme:dark){.name{fill:#e6e6e6}.pct{fill:#a0a0a0}}</style>
 <defs><clipPath id="bar"><rect x="10" y="8" width="400" height="8" rx="4"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="10.0000" y="8" width="216.0071" height="8" fill="#ededed"/>
-<rect x="226.0071" y="8" width="109.3834" height="8" fill="#b0b0b0"/>
-<rect x="335.3905" y="8" width="35.2433" height="8" fill="#898989"/>
-<rect x="370.6337" y="8" width="13.6845" height="8" fill="#737373"/>
-<rect x="384.3182" y="8" width="8.8122" height="8" fill="#636363"/>
-<rect x="393.1304" y="8" width="8.0616" height="8" fill="#535353"/>
-<rect x="401.1920" y="8" width="3.0925" height="8" fill="#454545"/>
-<rect x="404.2845" y="8" width="1.5807" height="8" fill="#393939"/>
-<rect x="405.8652" y="8" width="4.1348" height="8" fill="#303030"/>
+<rect x="10.0000" y="8" width="207.2657" height="8" fill="#ededed"/>
+<rect x="217.2657" y="8" width="119.2302" height="8" fill="#b0b0b0"/>
+<rect x="336.4959" y="8" width="33.8170" height="8" fill="#898989"/>
+<rect x="370.3129" y="8" width="15.0355" height="8" fill="#737373"/>
+<rect x="385.3484" y="8" width="8.4556" height="8" fill="#636363"/>
+<rect x="393.8040" y="8" width="7.7353" height="8" fill="#535353"/>
+<rect x="401.5394" y="8" width="2.9673" height="8" fill="#454545"/>
+<rect x="404.5067" y="8" width="1.5167" height="8" fill="#393939"/>
+<rect x="406.0234" y="8" width="3.9766" height="8" fill="#303030"/>
 </g>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13">
 <circle cx="14" cy="35" r="4" fill="#ededed"/>
 <text class="name" x="24" y="39" font-weight="500">Python</text>
-<text class="pct" x="135" y="39" text-anchor="end">54.0%</text>
+<text class="pct" x="135" y="39" text-anchor="end">51.8%</text>
 <circle cx="151" cy="35" r="4" fill="#b0b0b0"/>
 <text class="name" x="161" y="39" font-weight="500">C#</text>
-<text class="pct" x="272" y="39" text-anchor="end">27.3%</text>
+<text class="pct" x="272" y="39" text-anchor="end">29.8%</text>
 <circle cx="288" cy="35" r="4" fill="#898989"/>
 <text class="name" x="298" y="39" font-weight="500">JavaScript</text>
-<text class="pct" x="409" y="39" text-anchor="end">8.8%</text>
+<text class="pct" x="409" y="39" text-anchor="end">8.5%</text>
 <circle cx="14" cy="60" r="4" fill="#737373"/>
 <text class="name" x="24" y="64" font-weight="500">PowerShell</text>
-<text class="pct" x="135" y="64" text-anchor="end">3.4%</text>
+<text class="pct" x="135" y="64" text-anchor="end">3.8%</text>
 <circle cx="151" cy="60" r="4" fill="#636363"/>
 <text class="name" x="161" y="64" font-weight="500">HTML</text>
-<text class="pct" x="272" y="64" text-anchor="end">2.2%</text>
+<text class="pct" x="272" y="64" text-anchor="end">2.1%</text>
 <circle cx="288" cy="60" r="4" fill="#535353"/>
 <text class="name" x="298" y="64" font-weight="500">CSS</text>
-<text class="pct" x="409" y="64" text-anchor="end">2.0%</text>
+<text class="pct" x="409" y="64" text-anchor="end">1.9%</text>
 <circle cx="14" cy="85" r="4" fill="#454545"/>
 <text class="name" x="24" y="89" font-weight="500">C++</text>
-<text class="pct" x="135" y="89" text-anchor="end">0.8%</text>
+<text class="pct" x="135" y="89" text-anchor="end">0.7%</text>
 <circle cx="151" cy="85" r="4" fill="#393939"/>
 <text class="name" x="161" y="89" font-weight="500">C</text>
 <text class="pct" x="272" y="89" text-anchor="end">0.4%</text>
