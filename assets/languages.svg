@@ -2,29 +2,29 @@
 <style>.name{fill:#a0a0a0}.pct{fill:#a0a0a0}@media(prefers-color-scheme:light){.name{fill:#444444}.pct{fill:#666666}}@media(prefers-color-scheme:dark){.name{fill:#e6e6e6}.pct{fill:#a0a0a0}}</style>
 <defs><clipPath id="bar"><rect x="10" y="8" width="400" height="8" rx="4"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="10.0000" y="8" width="186.1239" height="8" fill="#ededed"/>
-<rect x="196.1239" y="8" width="135.6561" height="8" fill="#b0b0b0"/>
-<rect x="331.7800" y="8" width="31.1130" height="8" fill="#898989"/>
-<rect x="362.8930" y="8" width="16.2275" height="8" fill="#737373"/>
-<rect x="379.1205" y="8" width="7.9962" height="8" fill="#636363"/>
-<rect x="387.1167" y="8" width="7.2092" height="8" fill="#535353"/>
-<rect x="394.3259" y="8" width="7.2058" height="8" fill="#454545"/>
-<rect x="401.5316" y="8" width="2.7237" height="8" fill="#393939"/>
-<rect x="404.2553" y="8" width="5.7447" height="8" fill="#303030"/>
+<rect x="10.0000" y="8" width="182.3381" height="8" fill="#ededed"/>
+<rect x="192.3381" y="8" width="132.8968" height="8" fill="#b0b0b0"/>
+<rect x="325.2349" y="8" width="31.5374" height="8" fill="#898989"/>
+<rect x="356.7723" y="8" width="15.8974" height="8" fill="#737373"/>
+<rect x="372.6697" y="8" width="7.8336" height="8" fill="#636363"/>
+<rect x="380.5033" y="8" width="7.0625" height="8" fill="#535353"/>
+<rect x="387.5658" y="8" width="7.0592" height="8" fill="#454545"/>
+<rect x="394.6250" y="8" width="6.6172" height="8" fill="#393939"/>
+<rect x="401.2422" y="8" width="8.7578" height="8" fill="#303030"/>
 </g>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13">
 <circle cx="14" cy="35" r="4" fill="#ededed"/>
 <text class="name" x="24" y="39" font-weight="500">Python</text>
-<text class="pct" x="135" y="39" text-anchor="end">46.5%</text>
+<text class="pct" x="135" y="39" text-anchor="end">45.6%</text>
 <circle cx="151" cy="35" r="4" fill="#b0b0b0"/>
 <text class="name" x="161" y="39" font-weight="500">C#</text>
-<text class="pct" x="272" y="39" text-anchor="end">33.9%</text>
+<text class="pct" x="272" y="39" text-anchor="end">33.2%</text>
 <circle cx="288" cy="35" r="4" fill="#898989"/>
 <text class="name" x="298" y="39" font-weight="500">JavaScript</text>
-<text class="pct" x="409" y="39" text-anchor="end">7.8%</text>
+<text class="pct" x="409" y="39" text-anchor="end">7.9%</text>
 <circle cx="14" cy="60" r="4" fill="#737373"/>
 <text class="name" x="24" y="64" font-weight="500">PowerShell</text>
-<text class="pct" x="135" y="64" text-anchor="end">4.1%</text>
+<text class="pct" x="135" y="64" text-anchor="end">4.0%</text>
 <circle cx="151" cy="60" r="4" fill="#636363"/>
 <text class="name" x="161" y="64" font-weight="500">HTML</text>
 <text class="pct" x="272" y="64" text-anchor="end">2.0%</text>
@@ -35,10 +35,10 @@
 <text class="name" x="24" y="89" font-weight="500">CSS</text>
 <text class="pct" x="135" y="89" text-anchor="end">1.8%</text>
 <circle cx="151" cy="85" r="4" fill="#393939"/>
-<text class="name" x="161" y="89" font-weight="500">Inno Setup</text>
-<text class="pct" x="272" y="89" text-anchor="end">0.7%</text>
+<text class="name" x="161" y="89" font-weight="500">Go</text>
+<text class="pct" x="272" y="89" text-anchor="end">1.7%</text>
 <circle cx="288" cy="85" r="4" fill="#303030"/>
 <text class="name" x="298" y="89" font-weight="500">Others</text>
-<text class="pct" x="409" y="89" text-anchor="end">1.4%</text>
+<text class="pct" x="409" y="89" text-anchor="end">2.2%</text>
 </g>
 </svg>
